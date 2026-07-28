@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/apps/aemlab/clientlibs"/>
+    <filter root="/apps/aemlab/components"/>
+    <filter root="/apps/aemlab/i18n"/>
+</workspaceFilter>
