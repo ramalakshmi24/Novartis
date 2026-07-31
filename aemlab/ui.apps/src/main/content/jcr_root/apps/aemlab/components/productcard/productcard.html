@@ -1,0 +1,12 @@
+<h1>Product Card</h1>
+
+<div data-sly-use.features="com.aemlab.core.models.ProductCard">
+    <div data-sly-list.item="${features.productFeatures}">
+        <p>Icon: ${item.icon}</p>
+        <p>Text: ${item.freeText}</p>
+    </div>
+</div>
+
+<sly data-sly-use.teaser="com.adobe.cq.wcm.core.components.models.Teaser"/>
+<h2>${teaser.pretitle}</h2>
+<p>${teaser.title}</p>
